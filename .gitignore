@@ -1,5 +1,5 @@
 .venv/
 
-**/ETL_settings.csv
+settings/ETL_settings.csv
 
 data/output/
