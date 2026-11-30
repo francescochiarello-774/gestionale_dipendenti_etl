@@ -1,4 +1,4 @@
-# Gestionale Dipendenti — Giorno 10
+# Gestionale Dipendenti 
 
 Project work in Python per la gestione dei dipendenti, l'importazione e la pulizia di dati da più fonti e l'analisi dei dati tramite PostgreSQL.
 
@@ -34,4 +34,3 @@ python main.py
 1. **Gestione dipendenti:** inserimento con validazione dei dati e ricerca tramite cognome.
 2. **ETL multifonte:** importazione da CSV, Excel e JSON; pulizia, normalizzazione, controllo dei duplicati e dei valori mancanti; associazione dei dipartimenti al database. Esportazione dei dati elaborati, degli scarti e del report ETL. Il caricamento in modalità append richiede conferma e prevede controlli sull'esito dell'operazione.
 3. **Analisi e grafici:** analisi statistiche con Pandas e NumPy e generazione di cinque grafici PNG a partire dai dati presenti in PostgreSQL.
-
