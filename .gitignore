@@ -1,5 +1,4 @@
 .venv/
-
-settings/ETL_settings.csv
-
+__pycache__/
+ETL_settings.csv
 data/output/
