@@ -1,0 +1,21 @@
+nome,cognome,email,data_assunzione,stipendio,id_dipartimento
+Marco,Rossi,marco.rossi@azienda.it,2019-03-15,2400.0,1
+Laura,Bianchi,laura.bianchi@azienda.it,2020-06-01,1850.5,2
+Giulia,Verdi,giulia.verdi@azienda.it,2021-09-20,2100.0,1
+Paolo,Neri,paolo.neri@azienda.it,1900-01-01,2750.0,3
+Anna,Esposito,anna.esposito@azienda.it,2018-11-05,0.0,1
+Sara,Conti,sara.conti@azienda.it,2023-01-10,0.0,2
+Luca,Romano,luca.romano@azienda.it,1900-01-01,2600.0,
+Elena,Greco,Email non disponibile,2020-02-14,3200.0,3
+Davide,Marino,davide.marino@azienda.it,2022-07-30,2300.0,1
+Francesca,De Luca,francesca.deluca@azienda.it,2021-04-12,2050.0,2
+Chiara,Ricci,chiara.ricci@azienda.it,2019-12-31,1950.0,3
+Andrea,Bruno,andrea.bruno@azienda.it,2024-01-15,2900.0,2
+Simone,Gallo,simone.gallo@azienda.it,2020-05-04,2300.0,2
+Valentina,Costa,valentina.costa@azienda.it,1900-01-01,2500.0,1
+Roberto,Fontana,roberto.fontana@azienda.it,2017-10-23,3450.75,3
+Silvia,Moretti,silvia.moretti@azienda.it,2022-03-03,0.0,2
+Federica,Barbieri,federica.barbieri@azienda.it,2023-09-18,2150.0,1
+Alessandro,Lombardi,alessandro.lombardi@azienda.it,2018-02-28,2800.0,2
+Elisa,Marchetti,elisa.marchetti@azienda.it,2019-07-01,2350.0,3
+Nome non disponibile,Fiore,marta.fiore@azienda.it,2021-11-11,2200.0,2
