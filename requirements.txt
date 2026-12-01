@@ -1,0 +1,7 @@
+pandas
+numpy
+matplotlib
+seaborn
+SQLAlchemy
+psycopg2-binary
+jupyter
