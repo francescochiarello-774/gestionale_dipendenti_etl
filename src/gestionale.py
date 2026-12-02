@@ -5,12 +5,14 @@ from urllib.parse import urlparse
 import psycopg2
 from psycopg2 import Error
 
+from modello_ml import addestra_modello
+
 from etl_pipeline import read_input_settings, crea_engine, create_ETL_pipeline, crea_grafici
 
 # I parametri (database, percorsi, nomi dei file) stanno in un unico posto:
 # il file ETL_settings.csv, nella cartella principale del progetto (sopra src/).
 BASE_DIR = Path(__file__).resolve().parent.parent
-SETTINGS_FILE = BASE_DIR / "ETL_settings.csv"
+SETTINGS_FILE = BASE_DIR / "settings" / "ETL_settings.csv"
 
 engine = None        # usato da pandas (read_sql, to_sql)
 connessione = None   # usata dalle query del menu (psycopg2)
@@ -204,6 +206,7 @@ def menu():
         print("6 - Aumenta del 5% gli stipendi degli assunti nel 2020")
         print("7 - Pipeline ETL: pulisci il CSV, caricalo nel DB e crea i grafici")
         print("8 - Crea solo i grafici (senza ricaricare i dati)")
+        print("9 - Modello ML: stipendio sopra/sotto la mediana")
         print("0 - Esci")
         scelta = input("Scelta: ")
 
@@ -224,6 +227,8 @@ def menu():
             create_ETL_pipeline(SETTINGS_FILE)
         elif scelta == "8":
             crea_grafici(engine, OUTPUT_DIR)
+        elif scelta == "9":
+            addestra_modello(engine)
         elif scelta == "0":
             print("Arrivederci!")
         else:
