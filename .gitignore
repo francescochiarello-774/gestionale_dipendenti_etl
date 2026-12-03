@@ -2,3 +2,4 @@
 __pycache__/
 ETL_settings.csv
 data/output/
+src/config_ai.py

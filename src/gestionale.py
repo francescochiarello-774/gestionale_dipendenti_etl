@@ -7,6 +7,8 @@ from psycopg2 import Error
 
 from modello_ml import addestra_modello
 
+from ai_query import menu_ai
+
 from etl_pipeline import read_input_settings, crea_engine, create_ETL_pipeline, crea_grafici
 
 # I parametri (database, percorsi, nomi dei file) stanno in un unico posto:
@@ -207,6 +209,7 @@ def menu():
         print("7 - Pipeline ETL: pulisci il CSV, caricalo nel DB e crea i grafici")
         print("8 - Crea solo i grafici (senza ricaricare i dati)")
         print("9 - Modello ML: stipendio sopra/sotto la mediana")
+        print("10 - Chiedi qualcosa al database con l'AI")
         print("0 - Esci")
         scelta = input("Scelta: ")
 
@@ -229,6 +232,8 @@ def menu():
             crea_grafici(engine, OUTPUT_DIR)
         elif scelta == "9":
             addestra_modello(engine)
+        elif scelta == "10":
+            menu_ai(connessione)
         elif scelta == "0":
             print("Arrivederci!")
         else:
