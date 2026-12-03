@@ -5,3 +5,5 @@ seaborn
 SQLAlchemy
 psycopg2-binary
 jupyter
+openai
+scikit-learn
